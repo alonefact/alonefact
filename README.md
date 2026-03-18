@@ -1,4 +1,4 @@
-[![Banner](https://github.com/alonefact/Bio/blob/main/Banner%20h1.png)](https://hackerone.com/alonefact)
+[![Banner](https://github.com/alonefact/alonefact/blob/main/Banner%20h1.png?raw=true)](https://hackerone.com/alonefact)
 
 <h2 align="center">About</h2>
 
