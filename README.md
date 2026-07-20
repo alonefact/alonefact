@@ -37,3 +37,9 @@ I usually don’t share my work on GitHub, most of it stays in private repos.
     <td><img src="https://raw.githubusercontent.com/alonefact/alonefact/main/TrellixIcon.png" width="40" height="40"/></td>
   </tr>
 </table>
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/alonefact/alonefact/blob/main/IDA.png?raw=true" width="350" alt="IDA Pro">
+</p>
