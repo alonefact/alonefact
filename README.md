@@ -3,7 +3,7 @@
 <h2 align="center">About</h2>
 
 <p align="center">
-I'm a <strong>Reverse Engineer</strong> and <strong>Ethical Hacker</strong> who is dedicated on lower level security research. I like analyzing x86 assembly to find vulnerabilities and learn more about the internal workings of programs. I mainly reverse engineer with IDA Pro 9.1, and I sometimes shift focus to web API security.<br><br>
+I'm a <strong>Reverse Engineer</strong> and <strong>Ethical Hacker</strong> who is dedicated on lower level security research. I like analyzing x86 assembly to find vulnerabilities and learn more about the internal workings of programs. I mainly reverse engineer with IDA Pro 9.4, and I sometimes shift focus to web API security.<br><br>
 I usually don’t share my work on GitHub, most of it stays in private repos.
 </p>
 
@@ -41,5 +41,7 @@ I usually don’t share my work on GitHub, most of it stays in private repos.
 <br>
 
 <p align="center">
-  <img src="https://github.com/alonefact/alonefact/blob/main/IDA.png?raw=true" width="350" alt="IDA Pro">
+  <a href="https://hex-rays.com/pricing">
+    <img src="https://github.com/alonefact/alonefact/blob/main/IDA.png?raw=true" width="350" alt="IDA 9.4">
+  </a>
 </p>
